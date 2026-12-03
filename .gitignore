@@ -1,0 +1,13 @@
+.env
+.venv/
+venv/
+__pycache__/
+sample pdf/
+chroma_db/
+.DS_Store
+
+.projectmem/events.jsonl
+.projectmem/watch.pid
+.projectmem/watch.log
+.projectmem/structure.json
+3dec-embedding/
